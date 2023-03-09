@@ -1,1 +1,1 @@
-Welcome to the server-side-rendering wiki!
+Server-side-rendering
