@@ -1,12 +1,30 @@
 # Server-side-rendering
 
 ## 🔍 Analyseren
+### Briefing
+Op 6 maart kwam mijn opdrachtgever langs bij ons. De opdrachtgever heeft ons uitgelegd wat de bedoeling was van de opdracht. Er zijn aan ons twee userstories gegeven, 
+
+> 1. Als gebruiker wil ik een overzicht van toegankelijkheidsrichtlijnen kunnen bekijken, om te begrijpen wat er moet gebeuren om een website/app toegankelijker te maken.
+
+> 1. Als gebruiker wil ik detail informatie over een toegankelijkheidsrichtlijn bekijken, om te beoordelen of mijn website/app voldoet aan de richtlijn.
+
+Ook hebben we tijdens ons gesprek overlegd welke gegevens al in de Rest Api stonden of welke gegevens eventueel nog moesten worden toegevoegd aan de Rest Api.
+
+### Userstories
+### Debriefing
+Samen met de medestudenten en de opdrachtgever Vervoerregio Amsterdam hebben we afgesproken om één gezamelijke debriefing te versturen. We hebben in een groepje na besproken en gecontroleerd of iedereen begreep wat de bedoeling was. Sascha heeft de mail met de debriefing opgesteld en deze hebben we met zijn alle nagelezen en gecontroleerd. We hebben enkele kleine aanpassingen gemaakt en de debriefing verstuurd naar onze opdrachtgever.
+
+![image](https://user-images.githubusercontent.com/112857487/225592394-790184fa-d990-4782-bfda-36b980af73ce.png)
 
 ## 🎨 Ontwerpen
 
 ## 🔧 Bouwen
+In de vorige sprint heb ik geleerd hoe ik gegevens uit een Rest API kan ophalen en hoe ik deze data kan gebruiken op mijn website. Voor dit project heb ik mijn gegevens opgehaald uit de Rest API van https://api.vervoerregio-amsterdam.fdnd.nl//.
+
+
 
 ## 🚀 Integreren
+
 
 ## ✅ Testen
 
