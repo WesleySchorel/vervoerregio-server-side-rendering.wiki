@@ -28,6 +28,15 @@ Op 14 maar heeft Krijn de API verbeterd en allemaal dingen toegevoegd aan de API
 ## 🔧 Bouwen
 In de vorige sprint heb ik geleerd hoe ik gegevens uit een Rest API kan ophalen en hoe ik deze data kan gebruiken op mijn website. Voor dit project heb ik mijn gegevens opgehaald uit de Rest API van https://api.vervoerregio-amsterdam.fdnd.nl//.
 
+De server van mijn website werkte niet meer na 14 maart. Ik ben toen naar Sasha gegaan om samen met hem te kijken wat het probleem was. 
+```js
+const url = 'https://api.vervoerregio-amsterdam.fdnd.nl/api/v1/principles'
+```
+
+Doordat principles in de API hernoemd was naar principes lukte het niet om de  API op te halen. Ik heb dit dus veranderd en toen werkte mijn website weer.
+```js
+const url = 'https://api.vervoerregio-amsterdam.fdnd.nl/api/v1/principes'
+```
 
 
 ## 🚀 Integreren
