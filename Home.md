@@ -24,6 +24,7 @@ We hebben op 13 maart met de leden van Vervoerregio Amsterdam een nieuw overleg 
 Op 14 maar heeft Krijn de API verbeterd en allemaal dingen toegevoegd aan de API.
 
 ## 🎨 Ontwerpen
+De huidige website zal ik gaan bouwen in het oude ontwerp om eerst alle data op de juiste manier in te laden. Maar ik ben begonnen met het verbeteren van dit design.
 
 ## 🔧 Bouwen
 In de vorige sprint heb ik geleerd hoe ik gegevens uit een Rest API kan ophalen en hoe ik deze data kan gebruiken op mijn website. Voor dit project heb ik mijn gegevens opgehaald uit de Rest API van https://api.vervoerregio-amsterdam.fdnd.nl//.
@@ -55,7 +56,11 @@ Ik heb in de code van de website ook gebruik gemaakt van loops. Hierdoor wordt d
 ```
 
 ## 🚀 Integreren
+Open de terminal in Visual Studio Code en installeer Node doormiddel van het commando npm init. Voer hierna npm install uit. Om de pagina te open start je een server op door middel van npm start. Als de server weer gesloten moet worden kan je control + c / ^c gebruiken.
 
+In de intergratie fase heb ik de Toolgankelijk Tool (de website) voor Vervoerregio Amsterdam naar Github gepusht. Via cyclic.sh heb ik deze repo geselecteerd om zo mijn website via cyclic.sh online te zetten.
+
+De link die cyclic genereerde was: [https://doubtful-sweatpants-dog.cyclic.app/](https://doubtful-sweatpants-dog.cyclic.app/)
 
 ## ✅ Testen
 
