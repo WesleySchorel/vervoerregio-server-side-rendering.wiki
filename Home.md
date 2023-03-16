@@ -38,6 +38,14 @@ Doordat principles in de API hernoemd was naar principes lukte het niet om de  A
 const url = 'https://api.vervoerregio-amsterdam.fdnd.nl/api/v1/principes'
 ```
 
+Op de website heb ik routing toegepast.
+Maakt een route voor de index:
+```js
+app.get('/toolboard', function (req, res) {
+  console.log(data)
+  res.render('toolboard', {api: data, active: '/toolboard'})
+})
+```
 
 ## 🚀 Integreren
 
