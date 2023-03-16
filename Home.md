@@ -48,11 +48,14 @@ In het miroboard hebben we de beste dingen uit deze websites verzameld.
 ![image](https://user-images.githubusercontent.com/112857487/225609961-85e27a93-4b93-4fdb-b1a9-12537ceae07e.png)
 
 Voor het ontwerpen heb ik verschillende schetsen gemaakt. Gebaseerd op mijn eerdere design en de andere designs die de opdrachtgever mooi vond.
+
 ![image](https://user-images.githubusercontent.com/112857487/225614102-003dd437-eec2-4f51-8598-3dcaa67e7737.png)
 
 ![image](https://user-images.githubusercontent.com/112857487/225614158-e39305d7-6971-44b8-8645-913ae6e2a67b.png)
 
 ![image](https://user-images.githubusercontent.com/112857487/225614174-7439f2d4-3f42-45d0-855c-bcc9286a9fd8.png)
+
+Ik heb ook overlegd met de andere die betrokken zijn bij Vervoerregio Amsterdam wat hun inzichten waren op het design van het project om te vergelijken met wat ik had.
 
 ## 🔧 Bouwen
 In de bouwfase heb ik gebruik gemaakt van verschillende server-side en client-side methoden en technieken en ik heb deze ingezet om mijn ontwerp te kunnen realiseren. Je vind hier onder een paar voorbeelden uit mijn code.
@@ -126,6 +129,6 @@ Ik heb de website voor een tweede keer getest weer via Lighthouse op toegankelij
 
 [✔️] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
 
-[] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
+[✔️] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 
 [✔️] Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
