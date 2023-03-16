@@ -39,6 +39,8 @@ Op 14 maar heeft Krijn de API verbeterd en allemaal dingen toegevoegd aan de API
 De huidige website zal ik gaan bouwen in het oude ontwerp om eerst alle data op de juiste manier in te laden. Maar ik ben begonnen met het verbeteren van dit design.
 
 ## 🔧 Bouwen
+In de bouwfase heb ik gebruik gemaakt van verschillende server-side en client-side methoden en technieken en ik heb deze ingezet om mijn ontwerp te kunnen realiseren. Je vind hier onder een paar voorbeelden uit mijn code.
+
 In de vorige sprint heb ik geleerd hoe ik gegevens uit een Rest API kan ophalen en hoe ik deze data kan gebruiken op mijn website. Voor dit project heb ik mijn gegevens opgehaald uit de Rest API van https://api.vervoerregio-amsterdam.fdnd.nl//.
 
 De server van mijn website werkte niet meer na 14 maart. Ik ben toen naar Sasha gegaan om samen met hem te kijken wat het probleem was. 
@@ -67,6 +69,24 @@ Ik heb in de code van de website ook gebruik gemaakt van loops. Hierdoor wordt d
           <%})%>
 ```
 
+Ik heb gebruik gemaakt van Accordions om op deze manier een uitklapbare knop te maken. Hieronder ze je hoe ik dat gedaan heb.
+```js
+ let acc = document.getElementsByClassName("accordion");
+ let i;
+ 
+ for (i = 0; i < acc.length; i++) {
+   acc[i].addEventListener("click", function() {
+     this.classList.toggle("active");
+     let panel = this.nextElementSibling;
+     if (panel.style.maxHeight) {
+       panel.style.maxHeight = null;
+     } else {
+       panel.style.maxHeight = panel.scrollHeight + "px";
+     } 
+   });
+ }
+```
+
 ## 🚀 Integreren
 Open de terminal in Visual Studio Code en installeer Node doormiddel van het commando npm init. Voer hierna npm install uit. Om de pagina te open start je een server op door middel van npm start. Als de server weer gesloten moet worden kan je control + c / ^c gebruiken.
 
@@ -87,4 +107,4 @@ De link die cyclic genereerde was: [https://doubtful-sweatpants-dog.cyclic.app/]
 
 [] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 
-[] Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
+[✔️] Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
