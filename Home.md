@@ -1,12 +1,11 @@
 # Server-side-rendering
 ## Inhoud:
-[https://github.com/WesleySchorel/server-side-rendering/wiki#-analyseren](🔍 Analyseren)
-[https://github.com/WesleySchorel/server-side-rendering/wiki#-ontwerpen](🎨 Ontwerpen)
-[https://github.com/WesleySchorel/server-side-rendering/wiki#-bouwen](🔧 Bouwen)
-[https://github.com/WesleySchorel/server-side-rendering/wiki#-integreren](🚀 Integreren)
-[https://github.com/WesleySchorel/server-side-rendering/wiki#-testen](✅ Testen)
-[https://github.com/WesleySchorel/server-side-rendering/wiki#%EF%B8%8F-definitions-of-done](☑️ Definitions of done)
-
+[🔍 Analyseren](https://github.com/WesleySchorel/server-side-rendering/wiki#-analyseren)
+[🎨 Ontwerpen](https://github.com/WesleySchorel/server-side-rendering/wiki#-ontwerpen)
+[🔧 Bouwen](https://github.com/WesleySchorel/server-side-rendering/wiki#-bouwen)
+[🚀 Integreren](https://github.com/WesleySchorel/server-side-rendering/wiki#-integreren)
+[✅ Testen](https://github.com/WesleySchorel/server-side-rendering/wiki#-testen)
+[☑️ Definitions of done](https://github.com/WesleySchorel/server-side-rendering/wiki#%EF%B8%8F-definitions-of-done)
 
 ## 🔍 Analyseren
 ### Briefing
