@@ -1,4 +1,4 @@
-# Code review Refactoring
+# Best practices
 
 ## Analyseren:
 Sketchnoting tijdens het maken van notities. Om zo makkelijk terug te kunnen kijken op je verzamelde informatie.
@@ -9,7 +9,7 @@ Maak een breakdownschets aan de hand van je schetsen. Door dit te doen kan je al
 
 
 ## Bouwen:
-Gebruik em en het rem formaat in plaats van pixels. Dit is handig om responsive en styling te baseren op de viewport.
+Gebruik ```em``` en het ```rem``` formaat in plaats van ```px```. Dit is handig om responsive en styling te baseren op de viewport.
 
 
 ## Testen:
