@@ -1,4 +1,7 @@
 # Server-side-rendering
+## Inhoud:
+
+
 
 ## 🔍 Analyseren
 ### Briefing
