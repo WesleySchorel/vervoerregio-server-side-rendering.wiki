@@ -38,13 +38,20 @@ Doordat principles in de API hernoemd was naar principes lukte het niet om de  A
 const url = 'https://api.vervoerregio-amsterdam.fdnd.nl/api/v1/principes'
 ```
 
-Op de website heb ik routing toegepast.
-Maakt een route voor de index:
+Op de website heb ik routing toegepast. Dit maakt een route voor de index:
 ```js
 app.get('/toolboard', function (req, res) {
   console.log(data)
   res.render('toolboard', {api: data, active: '/toolboard'})
 })
+```
+
+Ik heb in de code van de website ook gebruik gemaakt van loops. Hierdoor wordt de structuur in deze code herhaalt. Hier is een voorbeeld van een forEach loop die in mijn code zit.
+```js
+<% api.principes.forEach(principe=> {
+        %>
+        <%= principe.titel %>
+          <%})%>
 ```
 
 ## 🚀 Integreren
