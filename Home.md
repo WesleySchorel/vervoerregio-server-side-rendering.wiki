@@ -4,6 +4,8 @@
 ### Briefing
 Op 6 maart kwam mijn opdrachtgever langs bij ons. De opdrachtgever heeft ons uitgelegd wat de bedoeling was van de opdracht. 
 
+Tijdens de briefing hebben we per user story screenshots van relevant studentenwerk uit semester 1 verzameld om een beeld te krijgen van wat er miste in de API en hoe wat de opdrachtgever voor ogen had bij dit project. Hier kan je het mirobord vinden: [https://miro.com/app/board/uXjVPhXSEn0=/](https://miro.com/app/board/uXjVPhXSEn0=/)
+
 Ook hebben we tijdens ons gesprek overlegd welke gegevens al in de Rest Api stonden of welke gegevens eventueel nog moesten worden toegevoegd aan de Rest Api.
 
 ### Userstories
@@ -17,6 +19,9 @@ De opdrachtgever heeft ons twee userstories gegeven, De userstories die ik tijde
 Samen met de medestudenten en de opdrachtgever Vervoerregio Amsterdam hebben we afgesproken om één gezamelijke debriefing te versturen. We hebben in een groepje na besproken en gecontroleerd of iedereen begreep wat de bedoeling was. Sascha heeft de mail met de debriefing opgesteld en deze hebben we met zijn alle nagelezen en gecontroleerd. We hebben enkele kleine aanpassingen gemaakt en de debriefing verstuurd naar onze opdrachtgever.
 
 ![image](https://user-images.githubusercontent.com/112857487/225592394-790184fa-d990-4782-bfda-36b980af73ce.png)
+
+### Best Practices
+We hebben de opdracht gekregen om Best Practices op te stellen. Ik heb voor elke fase uit de Development Lifecycle een Best Practice opgesteld: [https://github.com/WesleySchorel/server-side-rendering/wiki/Best-practices](https://github.com/WesleySchorel/server-side-rendering/wiki/Best-practices)
 
 ### Tweede overleg API
 We hebben op 13 maart met de leden van Vervoerregio Amsterdam een nieuw overleg gehad over de data die in de Rest Api staat. We hebben nogmaals gekeken naar welke data we nodig hebben en welke data er nog toegevoegd zou moeten worden. We hebben nu een beetje met de data kunnen werken en hierdoor hadden we nieuwe ideeen en inzichten.
