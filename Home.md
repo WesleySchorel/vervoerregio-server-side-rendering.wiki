@@ -117,6 +117,7 @@ De link die cyclic genereerde was: [https://doubtful-sweatpants-dog.cyclic.app/]
 Ik heb de website voor de eerste keer getest via Lighthouse op toegankelijkheid. De website heeft een score van 98. Ik ga dit nog oplossen.
 
 Ik heb de website voor een tweede keer getest weer via Lighthouse op toegankelijkheid. De home pagina heeft nu een wel een score van 100.
+
 ![image](https://user-images.githubusercontent.com/112857487/225609012-259e8ba4-e492-450e-9b48-4660d490e8e0.png)
 
 
