@@ -18,6 +18,11 @@ Samen met de medestudenten en de opdrachtgever Vervoerregio Amsterdam hebben we 
 
 ![image](https://user-images.githubusercontent.com/112857487/225592394-790184fa-d990-4782-bfda-36b980af73ce.png)
 
+### Tweede overleg API
+We hebben op 13 maart met de leden van Vervoerregio Amsterdam een nieuw overleg gehad over de data die in de Rest Api staat. We hebben nogmaals gekeken naar welke data we nodig hebben en welke data er nog toegevoegd zou moeten worden. We hebben nu een beetje met de data kunnen werken en hierdoor hadden we nieuwe ideeen en inzichten.
+
+Op 14 maar heeft Krijn de API verbeterd en allemaal dingen toegevoegd aan de API.
+
 ## 🎨 Ontwerpen
 
 ## 🔧 Bouwen
