@@ -36,7 +36,23 @@ We hebben op 13 maart met de leden van Vervoerregio Amsterdam een nieuw overleg 
 Op 14 maar heeft Krijn de API verbeterd en allemaal dingen toegevoegd aan de API.
 
 ## 🎨 Ontwerpen
-De huidige website zal ik gaan bouwen in het oude ontwerp om eerst alle data op de juiste manier in te laden. Maar ik ben begonnen met het verbeteren van dit design.
+Ik heb tijdens de ontwerpfase meerdere technieken gebruikt.
+
+Tijdens de analyse fase noemde de opdrachtgever drie websites die ze mooi vonden uit semester 1. 
+
+https://tom-toolgankelijk.student.fdnd.nl/
+https://vervoerregio-amsterdam-sascha-davidson.student.fdnd.nl/ 
+https://wesley-vervoerregio.student.fdnd.nl/
+
+In het miroboard hebben we de beste dingen uit deze websites verzameld. 
+![image](https://user-images.githubusercontent.com/112857487/225609961-85e27a93-4b93-4fdb-b1a9-12537ceae07e.png)
+
+Voor het ontwerpen heb ik verschillende schetsen gemaakt. Gebaseerd op mijn eerdere design en de andere designs die de opdrachtgever mooi vond.
+![image](https://user-images.githubusercontent.com/112857487/225614102-003dd437-eec2-4f51-8598-3dcaa67e7737.png)
+
+![image](https://user-images.githubusercontent.com/112857487/225614158-e39305d7-6971-44b8-8645-913ae6e2a67b.png)
+
+![image](https://user-images.githubusercontent.com/112857487/225614174-7439f2d4-3f42-45d0-855c-bcc9286a9fd8.png)
 
 ## 🔧 Bouwen
 In de bouwfase heb ik gebruik gemaakt van verschillende server-side en client-side methoden en technieken en ik heb deze ingezet om mijn ontwerp te kunnen realiseren. Je vind hier onder een paar voorbeelden uit mijn code.
@@ -95,6 +111,11 @@ In de intergratie fase heb ik de Toolgankelijk Tool (de website) voor Vervoerreg
 De link die cyclic genereerde was: [https://doubtful-sweatpants-dog.cyclic.app/](https://doubtful-sweatpants-dog.cyclic.app/)
 
 ## ✅ Testen
+Ik heb de website voor de eerste keer getest via Lighthouse op toegankelijkheid. De website heeft een score van 98. Ik ga dit nog oplossen.
+
+Ik heb de website voor een tweede keer getest weer via Lighthouse op toegankelijkheid. De home pagina heeft nu een wel een score van 100.
+![image](https://user-images.githubusercontent.com/112857487/225609012-259e8ba4-e492-450e-9b48-4660d490e8e0.png)
+
 
 ## ☑️ Definitions of done
 [✔️] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
