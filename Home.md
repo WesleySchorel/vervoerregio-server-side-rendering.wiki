@@ -1,1 +1,5 @@
-Server-side-rendering
+🔍 Analyseren
+🎨 Ontwerpen
+🔧 Bouwen
+🚀 Integreren
+✅ Testen
