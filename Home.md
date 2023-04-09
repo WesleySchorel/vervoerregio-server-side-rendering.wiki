@@ -14,6 +14,7 @@ Op 6 maart kwam mijn opdrachtgever langs bij ons. De opdrachtgever heeft ons uit
 Tijdens de briefing hebben we per user story screenshots van relevant studentenwerk uit semester 1 verzameld om een beeld te krijgen van wat er miste in de API en hoe wat de opdrachtgever voor ogen had bij dit project. Hier kan je het mirobord vinden: [https://miro.com/app/board/uXjVPhXSEn0=/](https://miro.com/app/board/uXjVPhXSEn0=/)
 
 Ook hebben we tijdens ons gesprek overlegd welke gegevens al in de Rest Api stonden of welke gegevens eventueel nog moesten worden toegevoegd aan de Rest Api.
+Dingen die we besproken hebben zijn, is de gebruiker nog steeds hetzelfde en welke dingen de opdrachtgever uit de vorige sprint graag terug zou willen zien. Ik heb hier op doorgevraagd en de antwoorden serieus genomen.
 
 ### Userstories
 De opdrachtgever heeft ons twee userstories gegeven, De userstories die ik tijdens sprint 8 zal behandelen zijn:
