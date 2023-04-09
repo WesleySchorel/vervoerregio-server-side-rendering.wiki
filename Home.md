@@ -36,6 +36,13 @@ We hebben op 13 maart met de leden van Vervoerregio Amsterdam een nieuw overleg 
 
 Op 14 maar heeft Krijn de API verbeterd en allemaal dingen toegevoegd aan de API.
 
+### Overleg op Teams
+Samen met Tom en Sasha heb ik meerdere keren overleg gehad over de API in een call in Microsoft Teams. We hebben de API uitgepluist, besproken en verbeteringen aan elkaar voorgesteld. 
+
+![image](https://user-images.githubusercontent.com/112857487/230768189-25c72e48-9b14-45f2-ab78-af184809c5f9.png)
+![image](https://user-images.githubusercontent.com/112857487/230768200-eb93d67f-b9ea-4a51-a19e-e50854c72434.png)
+
+
 ## 🎨 Ontwerpen
 Ik heb tijdens de ontwerpfase meerdere technieken gebruikt.
 
