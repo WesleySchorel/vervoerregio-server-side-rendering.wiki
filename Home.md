@@ -24,7 +24,7 @@ De opdrachtgever heeft ons twee userstories gegeven, De userstories die ik tijde
 > 2. Als gebruiker wil ik detail informatie over een toegankelijkheidsrichtlijn bekijken, om te beoordelen of mijn website/app voldoet aan de richtlijn.
 
 ### Debriefing
-Samen met de medestudenten en de opdrachtgever Vervoerregio Amsterdam hebben we afgesproken om één gezamelijke debriefing te versturen. We hebben in een groepje na besproken en gecontroleerd of iedereen begreep wat de bedoeling was. Sascha heeft de mail met de debriefing opgesteld en deze hebben we met zijn alle nagelezen en gecontroleerd. We hebben enkele kleine aanpassingen gemaakt en de debriefing verstuurd naar onze opdrachtgever.
+Samen met de medestudenten en de opdrachtgever Vervoerregio Amsterdam hebben we afgesproken om één gezamelijke debriefing te versturen. We hebben in een groepje na besproken en gecontroleerd of iedereen begreep wat de bedoeling was. Sascha heeft de mail met de debriefing opgesteld en deze hebben we met zijn alle nagelezen en gecontroleerd. Ik heb gevraagd en geluisterd naar de inzichten die de anderen hadden bij de debriefing. We hebben uiteindelijk enkele kleine aanpassingen gemaakt en de debriefing verstuurd naar onze opdrachtgever.
 
 ![image](https://user-images.githubusercontent.com/112857487/225592394-790184fa-d990-4782-bfda-36b980af73ce.png)
 
