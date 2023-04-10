@@ -1,5 +1,5 @@
 # Server-side-rendering
-## Inhoud:
+## Inhoudsopgave:
 * [🔍 Analyseren](https://github.com/WesleySchorel/server-side-rendering/wiki#-analyseren)
 * [🎨 Ontwerpen](https://github.com/WesleySchorel/server-side-rendering/wiki#-ontwerpen)
 * [🔧 Bouwen](https://github.com/WesleySchorel/server-side-rendering/wiki#-bouwen)
